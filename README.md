@@ -2,6 +2,17 @@
 
 AI-assisted hardware-building platform, built for the **SOON Hackathon**: describe an object or upload a photo, and Rivet turns it into an interactive 3D model built from separate parts. For the supported rover it goes further, with a design made from cataloged parts, a real BOM, wiring, assembly steps, a simulation and ESP32 starter firmware.
 
+## For MLH Fellowship reviewers
+
+If you're reviewing Rivet for the MLH Fellowship, please start with the [Python rover engineering engine](packages/engineering). Rivet was a team project, and the files below highlight David Zhao's contributions to building, validating, and repairing rover plans.
+
+- [Repair loop](packages/engineering/rivet_engine/repair.py#L104) — Start here to see how the engine tests proposed changes and accepts only those that remove a blocking failure without introducing another.
+- [Rover configurator](packages/engineering/rivet_engine/configurator.py#L441) — See how the engine turns a rover request into a build plan and calls the repair loop.
+- [Electrical validators](packages/engineering/rivet_engine/validators/electrical.py#L43) — See how the engine checks wiring, voltage compatibility, and motor current.
+- [Repair tests](packages/engineering/tests/test_repair.py) — See how the repair loop is tested when proposed changes succeed or fail.
+
+The [standalone CLI demo](packages/engineering/README.md#demo) runs offline without API keys.
+
 ## What it does
 
 Rivet has two build paths:
