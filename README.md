@@ -4,7 +4,7 @@ AI-assisted hardware-building platform, built for the **SOON Hackathon**: descri
 
 ## For MLH Fellowship reviewers
 
-If you're reviewing Rivet for the MLH Fellowship, please start with the [Python rover engineering engine](packages/engineering). Rivet was a team project, and the files below highlight David Zhao's contributions to building, validating, and repairing rover plans.
+If you're reviewing Rivet for the MLH Fellowship, please start with the [Python rover engineering engine](packages/engineering). Rivet was a team project, and the files below highlight my contributions to building, validating, and repairing rover plans.
 
 - [Repair loop](packages/engineering/rivet_engine/repair.py#L104) — Start here to see how the engine tests proposed changes and accepts only those that remove a blocking failure without introducing another.
 - [Rover configurator](packages/engineering/rivet_engine/configurator.py#L441) — See how the engine turns a rover request into a build plan and calls the repair loop.
